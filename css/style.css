@@ -9708,9 +9708,23 @@ textarea.form-control {
 
 .projects-container {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
-  gap: 25px; /* equal spacing */
+  grid-template-columns: repeat(3, 1fr); /* 💻 Laptop → always 3 */
+  gap: 20px;
   padding: 20px;
+}
+
+/* 📱 Tablet */
+@media (max-width: 992px) {
+  .projects-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 📲 Mobile */
+@media (max-width: 576px) {
+  .projects-container {
+    grid-template-columns: 1fr;
+  }
 }
 
 .project-card {
